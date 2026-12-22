@@ -1,0 +1,91 @@
+:root {
+  --bg-deep-1: #0c0d18;
+  --bg-deep-2: #131126;
+  --bg-deep-3: #111525;
+
+  --text-primary: #fcf9ff;
+  --text-title: #f5f2ff;
+  --text-row: #f4effb;
+  --text-body: #d1cbe4;
+  --text-muted: #beb8d4;
+  --text-subtle: #c1bbd4;
+  --text-column: #c5bdd9;
+  --text-date: #cec6df;
+  --text-lavender: #eadcff;
+  --text-pill: #dfd3f4;
+
+  --accent-bg: rgba(169, 145, 248, 0.2);
+  --accent-border: rgba(201, 178, 255, 0.38);
+  --card-bg: rgba(202, 184, 255, 0.08);
+  --card-border: rgba(235, 219, 255, 0.22);
+  --header-divider: rgba(196, 177, 253, 0.16);
+  --table-head-bg: rgba(18, 16, 33, 0.28);
+  --row-alt-bg: rgba(255, 255, 255, 0.03);
+  --row-hover-bg: rgba(198, 170, 255, 0.09);
+  --row-divider: rgba(208, 194, 248, 0.1);
+  --row-divider-strong: rgba(208, 194, 248, 0.15);
+
+  --btn-view-bg: rgba(191, 158, 255, 0.2);
+  --btn-view-bg-hover: rgba(191, 158, 255, 0.32);
+  --btn-view-border: rgba(205, 174, 255, 0.32);
+  --btn-ghost-bg: rgba(255, 255, 255, 0.05);
+  --btn-ghost-bg-hover: rgba(255, 255, 255, 0.1);
+  --btn-ghost-border: rgba(231, 217, 255, 0.2);
+
+  --menu-bg: #29213f;
+  --menu-border: rgba(201, 173, 243, 0.36);
+
+  --danger-text: #ffb8c8;
+  --danger-bg: rgba(255, 140, 168, 0.14);
+  --danger-border: rgba(255, 168, 184, 0.34);
+
+  --ok-dot: #63e6be;
+
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  color-scheme: dark;
+  font-family: var(--font-sans);
+  color: var(--text-body);
+  background-color: var(--bg-deep-1);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100svh;
+  background-color: var(--bg-deep-1);
+  background-image:
+    radial-gradient(ellipse 46% 32% at 14% 78%, rgba(34, 88, 108, 0.39) 0%, rgba(17, 19, 34, 0) 100%),
+    radial-gradient(ellipse 48% 32% at 83% 32%, rgba(84, 70, 170, 0.48) 0%, rgba(56, 41, 111, 0.24) 52%, rgba(23, 20, 43, 0) 100%),
+    linear-gradient(107.35deg, var(--bg-deep-1) 0%, var(--bg-deep-2) 55%, var(--bg-deep-3) 100%);
+  background-attachment: fixed;
+  color: var(--text-body);
+  overflow-x: hidden;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
