@@ -91,7 +91,7 @@ export default function FileTable({
             </div>
             <p className="vault-state-title">Chưa có tài liệu nào được duyệt</p>
             <p className="vault-state-desc">
-              Các tệp mới trong thư mục Vault_source sẽ xuất hiện để bạn xác nhận khi quét.
+              Các tài liệu sẽ được thêm bởi chính chủ.
             </p>
           </div>
         )}
